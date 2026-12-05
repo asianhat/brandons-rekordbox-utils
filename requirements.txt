@@ -1,0 +1,5 @@
+yt-dlp[default]
+mutagen
+imageio-ffmpeg
+pillow
+cryptography
